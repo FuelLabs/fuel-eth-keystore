@@ -18,7 +18,7 @@ digest = "0.10.6"
 hex = "0.4.3"
 hmac = "0.12.1"
 pbkdf2 = "0.11.0"
-rand = "0.8.5"
+rand = "0.9.3"
 scrypt = "0.10.0"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
